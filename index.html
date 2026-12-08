@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PHS Gás · Brand de feed</title>
+<meta name="claude:search" content="Brand de feed do Instagram de uma revenda de gás de cozinha: as postagens prontas em grade, a paleta, as fontes e as regras de texto e de layout. Serve como guia de marca e referência para criar novos cartazes no mesmo padrão.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: guia de marca de cliente, direto e prático
+   IDEA: a grade do perfil do Instagram como peça principal
+   PICTURE: os próprios posts, grandes
+   COLOUR and TYPE: petróleo, creme e laranja da marca; DM Sans
+   LAYOUT: grade de posts no topo, depois paleta, tipo e regras */
+:root{color-scheme:light dark;--bg:light-dark(#F4EFE7,#06343A);--ink:light-dark(#06343A,#F4EFE7);--mut:light-dark(#4a6366,#a9c3c5);--ac:#F06F35}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'DM Sans',Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 10px;text-wrap:balance}
+h2{font-size:26px;margin:0 0 16px}h3{font-size:19px;margin:0 0 10px}
+p{max-width:68ch;margin:0 0 12px}.mut{color:var(--mut)}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px;margin-top:24px}
+.grade figure{margin:0}.grade img{width:100%;aspect-ratio:4/5;display:block;border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.grade figcaption{font-size:14px;margin-top:8px;color:var(--mut)}
+.cores{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.cor div{height:80px;border-radius:8px;border:1px solid rgba(128,128,128,.3)}.cor b{display:block;margin-top:6px}.cor span{font-size:14px;color:var(--mut)}
+ul{padding-left:20px;max-width:70ch}li{margin-bottom:6px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px}
+a{color:var(--ac)}
+</style></head><body>
+<section class="band">
+<h1>PHS Gás · Brand de feed v1.3</h1>
+<p class="mut">Padrão fixo dos cartazes do Instagram. Toda peça nova parte do <a href="brand.css">brand.css</a> e muda só o conteúdo.</p>
+<div class="grade" id="g"></div>
+</section>
+<section class="band cols">
+<div><h2>Cores</h2><div class="cores" id="c"></div></div>
+<div><h2>Tipografia</h2>
+<p><b>Títulos:</b> Bricolage Grotesque 800, 104 px, 2 linhas, segunda linha em laranja.</p>
+<p><b>Texto:</b> DM Sans 500/700, 36 a 42 px.</p>
+<p><b>Rodapé:</b> chamada única + botão laranja com ícone do WhatsApp e (21) 97539-0806.</p></div>
+</section>
+<section class="band cols">
+<div><h2>Estrutura de cada cartaz</h2><ul>
+<li>Logo no topo à esquerda (em cartão creme no fundo escuro).</li>
+<li>Título grande com uma situação real ou um fato.</li>
+<li>Miolo: lista "1. 2. 3.", número grande ou foto no círculo laranja.</li>
+<li>Produto em close: botijão recortado subindo de baixo.</li>
+<li>Barra petróleo fixa embaixo com uma chamada só.</li>
+<li>Feed alternando fundo creme e fundo escuro.</li></ul></div>
+<div><h2>Não usar</h2><ul>
+<li>Numeração de série ou de pilar ("01 Somos daqui").</li>
+<li>Etiquetas em caixa alta espaçada, selos, anéis e filetes.</li>
+<li>Degradê ou brilho atrás de números.</li>
+<li>Imagens geradas por IA: só fotos enviadas pelo Pedro.</li>
+<li>Frases poéticas ou slogan ("com nome e rua").</li>
+<li>"Distribuidora", "delivery", "GLP", "P13", "rapidinho", "na hora".</li>
+<li>Prazo diferente de "25 a 30 minutos, podendo chegar antes".</li></ul></div>
+</section>
+<section class="band"><h2>Imagens da marca</h2>
+<p class="mut">Só fotos enviadas pelo Pedro, nunca geradas por IA. Toda imagem entra de um destes dois jeitos.</p>
+<div class="cols">
+<div><h3>1 · Foto no círculo</h3><img src="post-06-quem-entrega.png" alt="Exemplo de foto no círculo" style="width:100%;max-width:420px;border-radius:6px">
+<ul><li>Círculo de 720 px saindo pela direita, borda laranja de 14 px e contorno teal fino por fora.</li>
+<li>Pessoa ou entregador centralizado no círculo, rosto no terço de cima.</li>
+<li>Texto sempre à esquerda, sem encostar no círculo.</li>
+<li>Usar para: equipe, entregador, depósito, cliente.</li></ul></div>
+<div><h3>2 · Produto em close</h3><img src="post-07-botijao.png" alt="Exemplo de produto em close" style="width:100%;max-width:420px;border-radius:6px">
+<ul><li>Botijão recortado, sem fundo, na largura toda do post.</li>
+<li>Sobe de baixo e fica cortado pela barra do rodapé.</li>
+<li>Sempre sobre o fundo escuro, sem moldura e sem brilho atrás.</li>
+<li>Usar para: pedido, prazo, produto, segurança do botijão.</li></ul></div>
+</div>
+<h3 style="margin-top:28px">Arquivos</h3>
+<div class="grade" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))">
+<figure><a href="img/logo-phs.png"><img src="img/logo-phs.png" alt="Logo PHS" style="aspect-ratio:auto;background:#fff;padding:16px;box-shadow:none"></a><figcaption>Logo (PNG sem fundo)</figcaption></figure>
+<figure><a href="img/avatar-entregador.jpg"><img src="img/avatar-entregador.jpg" alt="Avatar entregador" style="aspect-ratio:auto"></a><figcaption>Avatar entregador</figcaption></figure>
+<figure><a href="img/botijao-topo.png"><img src="img/botijao-topo.png" alt="Botijão recortado" style="aspect-ratio:auto;background:#06343A;box-shadow:none"></a><figcaption>Botijão recortado (PNG)</figcaption></figure>
+</div>
+<p class="mut" style="margin-top:12px">Não usar: foto com véu ou filtro colorido por cima, foto de banco de imagem, foto ocupando o fundo inteiro atrás do texto.</p>
+</section>
+<section class="band"><h2>Pendências com a PHS</h2><ul>
+<li>"Distribuidora" na logo e o slogan antigo "Ligou, pediu chegou!".</li>
+<li>Permissão para usar a marca e as fotos da Supergasbras (posts 01, 06 e 07).</li>
+<li>Confirmar WhatsApp, pagamento na entrega e locais dos 17 depósitos.</li>
+<li>Validar as dicas de segurança e de economia em fonte oficial.</li></ul></section>
+<script>{
+const P=[['post-01-somos-daqui','Tem um depósito perto da sua casa'],['post-02-teste-do-sabao','Cheiro de gás? Teste com sabão'],['post-03-prazo','O gás acabou no meio do almoço?'],['post-04-economia','3 hábitos que fazem o gás durar mais'],['post-05-bairro','Qual é o seu bairro?'],['post-06-quem-entrega','Aqui você nem dá o endereço'],['post-07-botijao','Botijão cheio sem sair de casa']];
+document.getElementById('g').innerHTML=P.map(([f,t])=>`<figure><a href="${f}.png"><img src="${f}.png" alt="${t}" loading="lazy"></a><figcaption>${t}</figcaption></figure>`).join('');
+const C=[['Creme','#F4EFE7','fundo claro'],['Petróleo','#06343A','fundo escuro e texto'],['Teal','#01858D','cor da logo'],['Água','#5BC4CB','detalhes'],['Laranja','#F06F35','destaque e ação']];
+document.getElementById('c').innerHTML=C.map(([n,h,u])=>`<div class="cor"><div style="background:${h}"></div><b>${n} ${h}</b><span>${u}</span></div>`).join('');
+}</script>
+</body></html>
